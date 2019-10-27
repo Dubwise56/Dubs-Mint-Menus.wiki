@@ -1,6 +1,8 @@
-Welcome to the Dubs-Mint-Menus wiki!
+Mint menus started as the anti drop down menu mod. The default drop down lists in Rimworld were a pain to use when running large numbers of mods, and even if you weren't they still provided no information at a glance and opening and closing the infocards over and over to compare stats was far from a user friendly experience.
 
-Click the buttons on the right to view the thingies
+So in an attempt to solve this problem for players i created this mod, it started as just an extension to the bills tab and a replacement plant setting menu, but now also includes an extra architect menu, extra research menu, health bills extension, and has a mint wheel tool for quickly accessing designators via the mouse
+
+A short tutorial video showing the features will be added here soon
 
 If you have enjoyed the content i have added to the game over the years please consider showing support
 
