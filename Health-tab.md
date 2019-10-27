@@ -1,3 +1,3 @@
 Mint menus adds an extension to the operations tab in the health tab for pawns, it's a simply list for all available bills and their required ingredients with a search filter
 
-Any listed recipes with a red cross are operations that relate to a specific health condition that the pawn has, for example if they have a damaged left leg then bills for replacing the left leg with prosthetics will be marked with a red cross, this helps to see what operations should be done at a glance and reduces the chance of removing or replacing the wrong bodypart
+Any listed recipes with a red cross are operations that relate to a specific health condition that the pawn has, for example if they have a damaged left leg then bills for replacing the left leg with prosthetics will be marked with a red cross, this helps to see at a glance what operations should be done and reduces the chance of removing or replacing the wrong bodypart
