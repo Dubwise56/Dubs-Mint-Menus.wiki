@@ -1,0 +1,3 @@
+Mint menus adds a replacement menu for setting plants, this menu includes the same search tool as other menus and simply makes it easier to see what a plant looks like, and what their stats are, as with the other menus this is especially useful when running a large number of modded plants.
+
+You can shift click or double click a zone to select multiple growing zones and set all of them at the same time.
